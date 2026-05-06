@@ -4,17 +4,7 @@
 
 
 
-Muito Ruimmmmmm.
-
- A cidade é um lixo quase não tem nada, as praias são sem vida, quase não tem nada nos mercados e inclusive muitas coisas estregadas, obviamente isso foi consequência do final do ano.
-
-Única praia boa é Riviera.
+Em uma tarde quente no dia 21 de dezembro de 2025, tive o privilégio de presenciar um espetáculo de jogo oferecido ao campeonato da Copa do Brasil. O ambiente na Neo Química Arena transcendia o mero entusiasmo esportivo; tratava-se de uma atmosfera de devoção absoluta, onde a Fiel Torcida, em uníssono, estabelecia um cenário de imponência e pressão psicológica sobre o adversário carioca.
 
 
-
-blaalalalallalalalalalalla
-
-
-
-alteração .
-
+alteração feita na nuvem
